@@ -4,7 +4,6 @@
 
 <p align="center">
   <a href="mailto:mdamatheus1223@gmail.com"><img src="https://img.shields.io/badge/E--mail-mdamatheus1223%40gmail.com-34D399?style=flat-square&logo=gmail&logoColor=white&labelColor=0B0F14"></a>
-  <a href="https://www.linkedin.com/in/SEU-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-conectar-22D3EE?style=flat-square&logo=linkedin&logoColor=white&labelColor=0B0F14"></a>
   <a href="https://mvtheusd.github.io"><img src="https://img.shields.io/badge/Portf%C3%B3lio-mvtheusd.github.io-9BA9B7?style=flat-square&logo=googlechrome&logoColor=white&labelColor=0B0F14"></a>
   <img src="https://img.shields.io/badge/Belo%20Horizonte-MG,%20Brasil-5A6B7C?style=flat-square&logo=googlemaps&logoColor=white&labelColor=0B0F14">
 </p>
@@ -134,7 +133,6 @@ Estou aberto a oportunidades como **desenvolvedor Python/Django** ou **full stac
 
 <p align="left">
   <a href="mailto:mdamatheus1223@gmail.com"><img src="https://img.shields.io/badge/Falar%20comigo%20por%20e--mail-34D399?style=for-the-badge&logo=gmail&logoColor=0B0F14"></a>
-  <a href="https://www.linkedin.com/in/SEU-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-22D3EE?style=for-the-badge&logo=linkedin&logoColor=0B0F14"></a>
 </p>
 
 <div align="center">
