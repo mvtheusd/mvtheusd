@@ -9,6 +9,10 @@
   <img src="https://img.shields.io/badge/Belo%20Horizonte-MG,%20Brasil-5A6B7C?style=flat-square&logo=googlemaps&logoColor=white&labelColor=0B0F14">
 </p>
 
+<p align="center">
+  <a href="https://github.com/mvtheusd/erp-crm-estudo-de-caso"><img src="https://img.shields.io/badge/%F0%9F%93%8A%20Estudo%20de%20caso-ERP%2FCRM%20em%20produ%C3%A7%C3%A3o%20%C2%B7%201.785%20commits-34D399?style=for-the-badge&logoColor=0B0F14&labelColor=0B0F14"></a>
+</p>
+
 ---
 
 ## Sobre
@@ -45,8 +49,15 @@ num lugar só.
 | **Tempo real** | WebSockets (Channels) para notificação e atendimento simultâneo |
 | **Assíncrono** | Celery e Redis para tarefas pesadas: NF-e, e-mail, relatório, importação |
 
-**Escala do que mantenho:** 210 models · 1.150+ views · 458 migrations · ~190 mil linhas
-de Python · ~59 mil de JavaScript · **1.554 commits meus desde janeiro de 2026**
+**Escala do que mantenho:** 219 models · 1.378 views · 492 migrations · 219 mil linhas
+de Python · 72 mil de JavaScript · 391 templates · 12 apps Django
+
+**1.785 commits meus em 145 dias de trabalho**, de 24/01/2026 a 01/09/2026 — oito meses
+seguidos, nenhum mês vazio.
+
+> 📊 **[Estudo de caso completo →](https://github.com/mvtheusd/erp-crm-estudo-de-caso)**
+> Os números acima, mês a mês, com o comando `git` que reproduz cada um — e as decisões
+> técnicas por trás de cada módulo.
 
 ---
 
